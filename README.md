@@ -1,49 +1,48 @@
-# 🦎 Tom Lizard — Cadeau pour Chloé
+# 🦎 Tom Lizard — Gift for Chloé
 
-Ce dépôt regroupe les fichiers de conception 3D (CAO/STL) et la documentation d'une figurine interactive **Tom Lizard** montée sur un socle *"Joyeux 21 ans"* avec module sonore intégré.
-
----
-
-## 📋 Présentation du projet
-
-- **Figurine articulée :** Lézard imprimé en 3D avec un corps segmenté flexible pour bouger et vibrer facilement.
-- **Socle personnalisé :** Socle avec inscription *"Joyeux 21 ans"*, grille pour le haut-parleur et boutons (`PLAY` / `REC`) pour déclencher le son.
-- **Électronique :** Module sonore DIY (120 s max, haut-parleur, microphone et boutons-poussoirs) intégré dans le socle.
+This repository contains the 3D design files (CAD/STL) and documentation for an interactive **Tom Lizard** figurine mounted on a *"Joyeux 21 ans"* (*"Happy 21st Birthday"*) base with an integrated sound module.
 
 ---
 
-## 📂 Contenu du dépôt
+## 📋 Project Overview
 
-- `/cad/` : Fichiers sources CAO modifiables
-- `/stl/` : Fichiers prêts pour l'impression 3D (figurine, socle, boutons, détails)
-- `92e52b98-cfcb-4317-9036-a5397fb8a977.jpeg` : Module sonore utilisé
-- Fichiers `.mov` : Vidéos de test et de démonstration
+- **Articulated Figurine:** 3D-printed lizard with a flexible segmented body designed to move and vibrate easily.
+- **Custom Base:** Base featuring the inscription *"Joyeux 21 ans"*, a speaker grille, and buttons (`PLAY` / `REC`) to trigger the audio.
+- **Electronics:** DIY sound module (120 s max, speaker, microphone, and push buttons) integrated inside the base.
 
 ---
 
-## 📸 Aperçu & Vidéos
+## 📂 Repository Contents
 
-### Module sonore
+- `/cad/`: Editable source CAD files
+- `/stl/`: 3D-print-ready files (figurine, base, buttons, details)
+- `92e52b98-cfcb-4317-9036-a5397fb8a977.jpeg`: Sound module used
+- `.mov` files: Test and demonstration videos
+
+---
+
+## 📸 Preview & Videos
+
+### Sound Module
 <p align="center">
-  <img src="https://github.com/ludo1029/Cadeau-Chlo--Tom-Lizard/blob/main/92e52b98-cfcb-4317-9036-a5397fb8a977.jpeg?raw=1" alt="Module sonore" width="420" />
+  <img src="https://github.com/ludo1029/Cadeau-Chlo--Tom-Lizard/blob/main/92e52b98-cfcb-4317-9036-a5397fb8a977.jpeg?raw=1" alt="Sound module" width="420" />
 </p>
 
-### Démonstrations
-- **Prototype / tests :**
+### Demonstrations
+- **Prototype / tests:**
   <p align="center">
-  <img src=lezardblanc.png />
+  <img src="lezardblanc.png" alt="Prototype" />
 </p>
-- **Rendu final :** 
+- **Final result:** 
 
 <p align="center">
-  <img src=lezardvert.png />
+  <img src="lezardvert.png" alt="Final result" />
 </p>
-
 
 ---
 
-## 🔧 Montage rapide
+## 🔧 Quick Assembly
 
-1. Imprimer la figurine, le socle et les éléments complémentaires.
-2. Installer le module sonore (haut-parleur orienté vers la grille et boutons accessibles).
-3. Enregistrer le son souhaité, assembler l'ensemble et fixer la figurine sur le socle.
+1. 3D print the figurine, base, and additional parts.
+2. Install the sound module (with the speaker facing the grille and the buttons accessible).
+3. Record the desired audio, assemble the enclosure, and attach the figurine onto the base.
