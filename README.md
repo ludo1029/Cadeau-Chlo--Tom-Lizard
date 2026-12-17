@@ -27,6 +27,10 @@ Ce dépôt regroupe les fichiers de conception 3D (CAO/STL) et la documentation 
 <p align="center">
   <img src="https://github.com/ludo1029/Cadeau-Chlo--Tom-Lizard/blob/main/92e52b98-cfcb-4317-9036-a5397fb8a977.jpeg?raw=1" alt="Module sonore" width="420" />
 </p>
+<p align="center">
+  <img src=lezardblanc.png />
+</p>
+
 
 ### Démonstrations
 - **Prototype / tests :** [Voir la vidéo](https://github.com/ludo1029/Cadeau-Chlo--Tom-Lizard/blob/main/e398a3f6-fab3-4b47-96b0-698f8f5b7912.mov)
