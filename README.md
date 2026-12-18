@@ -12,15 +12,6 @@ This repository contains the 3D design files (CAD/STL) and documentation for an 
 
 ---
 
-## 📂 Repository Contents
-
-- `/cad/`: Editable source CAD files
-- `/stl/`: 3D-print-ready files (figurine, base, buttons, details)
-- `92e52b98-cfcb-4317-9036-a5397fb8a977.jpeg`: Sound module used
-- `.mov` files: Test and demonstration videos
-
----
-
 ## 📸 Preview & Videos
 
 ### Sound Module
